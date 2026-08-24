@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Version=1.0
+_Name=Install Utile OS 26
+_GenericName=Install Utile OS
+Exec=sudo -E /usr/bin/calamares-launch-normal
+_Comment=System Installer
+Icon=utile-installer
+Terminal=false
+StartupNotify=true
+Categories=Qt;System;
+Keywords=installer;calamares;system;

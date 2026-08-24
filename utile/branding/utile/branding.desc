@@ -1,0 +1,32 @@
+---
+componentName: utile
+
+windowExpanding:    fullscreen
+welcomeStyleCalamares:   false
+
+strings:
+    productName:         Utile OS
+    shortProductName:    Utile OS
+    version:             26
+    shortVersion:        abstract
+    versionedName:       Utile OS 26 "Abstract Assembly"
+    shortVersionedName:  Utile OS 26
+    bootloaderEntryName: Utile OS
+    productUrl:          https://utile-os-web.mailworker.workers.dev/
+    supportUrl:          https://utile-os-web.mailworker.workers.dev/
+
+welcomeExpandingLogo:   false
+
+images:
+    productLogo:         "logo.png"
+    productIcon:         "icon.png"
+    productWelcome:      "welcome.png"
+
+slideshow:               "show.qml"
+slideshowAPI:            1
+
+style:
+   sidebarBackground:    "#B39169"
+   sidebarText:          "#FFFFFF"
+   sidebarTextSelect:   "#FFFFFF"
+   sidebarTextHighlight: "#bfa78a"

@@ -1,0 +1,5 @@
+[Desktop Entry]
+Exec=/usr/libexec/start-utile-oem-env
+Name=Utile OS OEM Environment
+Comment=Starts the Utile OS OEM Environment
+Type=Application

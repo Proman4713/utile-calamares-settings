@@ -1,8 +1,8 @@
-Source: calamares-settings-ubuntu
+Source: utile-calamares-settings
 Section: devel
 Priority: optional
-Maintainer: Lubuntu Developers <lubuntu-devel@lists.ubuntu.com>
-Uploaders: Simon Quigley <tsimonq2@ubuntu.com>
+Maintainer: Aaser Abd-el Sabour <proman4713@gmail.com>
+Original-Maintainer: Lubuntu Developers <lubuntu-devel@lists.ubuntu.com>
 Build-Depends: calamares (>= 3.3.5),
                cmake,
                debhelper-compat (= 13),
@@ -19,49 +19,20 @@ Build-Depends: calamares (>= 3.3.5),
                qttools5-dev,
                qttools5-dev-tools
 Standards-Version: 4.6.2
-Homepage: https://code.launchpad.net/~ubuntu-qt-code/+git/calamares-settings-ubuntu
-Vcs-Browser: https://git.lubuntu.me/Lubuntu/calamares-settings-ubuntu/
-Vcs-Git: https://git.lubuntu.me/Lubuntu/calamares-settings-ubuntu.git
+Homepage: https://github.com/Proman4713/utile-calamares-settings
 Rules-Requires-Root: no
 
-Package: calamares-settings-kubuntu
+Package: utile-calamares-settings
 Architecture: all
 Depends: calamares-settings-ubuntu-common (>= ${binary:Version}),
          ${misc:Depends}
 Conflicts: calamares-settings-ubuntu-flavor
 Provides: calamares-settings-ubuntu-flavor
-Description: Kubuntu Calamares Settings and Branding
- This package contains the Calamares settings and branding for Kubuntu.
+Description: Utile OS Calamares Settings and Branding
+ This package contains the Calamares settings and branding for Utile OS.
  As part of the branding the installer slideshow is contained within.
- The settings ensure a proper Kubuntu desktop is installed with the
- KDE Plasma desktop environment.
-
-Package: calamares-settings-lubuntu
-Architecture: all
-Depends: calamares-settings-ubuntu-common (>= ${binary:Version}),
-         ${misc:Depends}
-Recommends: lubuntu-installer-prompt
-Conflicts: calamares-settings-ubuntu-flavor
-Provides: calamares-settings-ubuntu-flavor
-Description: Lubuntu Calamares Settings and Branding
- This package contains the Calamares settings and branding for Lubuntu.
- As part of the branding the installer slideshow is contained within.
- The settings ensure a proper Lubuntu desktop is installed with the
- LXQt desktop environment.
-
-Package: calamares-settings-ubuntu-unity
-Architecture: all
-Depends: calamares-settings-ubuntu-common (>= ${binary:Version}),
-         qt5-style-kvantum,
-         qt5-style-kvantum-themes,
-         ${misc:Depends}
-Conflicts: calamares-settings-ubuntu-flavor
-Provides: calamares-settings-ubuntu-flavor
-Description: Ubuntu Unity Calamares Settings and Branding
- This package contains the Calamares settings and branding for Ubuntu Unity.
- As part of the branding the installer slideshow is contained within.
- The settings ensure a proper Ubuntu Unity desktop is installed with the
- Unity desktop environment.
+ The settings ensure a proper Utile OS desktop is installed with the
+ GNOME desktop environment.
 
 Package: calamares-settings-ubuntu-common
 Architecture: any
