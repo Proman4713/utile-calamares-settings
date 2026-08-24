@@ -10,7 +10,7 @@ all:
 	# OEM setup stuff
 	(cd utile && mkdir oemconfig && cd oemconfig && mkdir -p usr/bin && mkdir -p etc/calamares && mkdir -p usr/share/xsessions && mkdir -p usr/libexec && mkdir -p etc && mkdir -p usr/share/applications && mkdir -p home/oem/Desktop)
 	(cp utile/calamares-logs-helper utile/oemconfig/usr/bin/)
-	(cp utile/oem/sddm.conf utile/oemconfig/etc/)
+	(mkdir -p utile/oemconfig/etc/gdm && cp utile/oem/gdm.conf utile/oemconfig/etc/gdm/custom.conf)
 	(cp utile/oem/sudoers.oem utile/oemconfig/etc/ && chmod 400 utile/oemconfig/etc/sudoers.oem)
 	(cp utile/oem/calamares-oemfinish.sh utile/oemconfig/usr/libexec/)
 	(cp utile/oem/calamares-finish-oem utile/oemconfig/usr/bin/)

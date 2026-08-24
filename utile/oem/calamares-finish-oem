@@ -9,12 +9,13 @@ EOL
 )";
 
 if kdialog --warningyesno "${msg}"; then
-  sddm_file="$(cat <<EOL
-[Autologin]
-Session=utile-oem-environment
-User=oem
+  gdm_file="$(cat <<EOL
+[daemon]
+DefaultSession=utile-oem-environment
+AutomaticLoginEnable=true
+AutomaticLogin=oem
 EOL
 )"
-  echo "$sddm_file" | sudo tee /etc/sddm.conf
+  echo "$gdm_file" | sudo tee /etc/gdm/custom.conf
   kdialog --msgbox 'Done. The account setup wizard will run on next bootup.'
 fi
