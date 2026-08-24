@@ -7,9 +7,9 @@ export XDG_DATA_DIRS="/usr/share/Utile:"$XDG_DATA_DIRS
 export XDG_SESSION_CLASS="user"
 export XDG_SESSION_DESKTOP="Utile"
 export DESKTOP_SESSION="Utile"
-export QT_STYLE_OVERRIDE="Breeze"
-export QT_QPA_PLATFORMTHEME="lxqt"
-export BROWSER='sudo -H -u utile firefox'
+export QT_STYLE_OVERRIDE="kvantum"
+export QT_QPA_PLATFORMTHEME="gnome"
+export BROWSER='sudo -H -u utile brave-browser-stable'
 
 /usr/bin/openbox &
 /usr/bin/basicwallpaper /usr/share/utile/wallpapers/utile-default-wallpaper.png &

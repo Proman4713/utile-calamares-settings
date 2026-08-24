@@ -9,3 +9,4 @@ utile/oem/calamares-launch-oem.desktop usr/share/applications/
 utile/oem/calamares-oemprep.sh usr/libexec/
 utile/oemconfig.tar.gz etc/calamares/
 utile/settings.conf etc/calamares/
+utile/kvantum.kvconfig etc/xdg/Kvantum/
