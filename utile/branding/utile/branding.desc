@@ -3,6 +3,8 @@ componentName: utile
 
 windowExpanding:    fullscreen
 welcomeStyleCalamares:   false
+sidebar:                 none
+welcomeExpandingLogo:    true
 
 strings:
     productName:         Utile OS
@@ -13,12 +15,10 @@ strings:
     shortVersionedName:  Utile OS 26
     bootloaderEntryName: Utile OS
     productUrl:          https://utile-os-web.mailworker.workers.dev/
-    supportUrl:          https://utile-os-web.mailworker.workers.dev/
-
-welcomeExpandingLogo:   false
+    # TODO: 
+    releaseNotesUrl:     https://utile-os-web.mailworker.workers.dev/
 
 images:
-    productLogo:         "logo.png"
     productIcon:         "icon.png"
     productWelcome:      "welcome.png"
 
@@ -26,7 +26,9 @@ slideshow:               "show.qml"
 slideshowAPI:            1
 
 style:
-   sidebarBackground:    "#B39169"
-   sidebarText:          "#FFFFFF"
-   sidebarTextSelect:   "#FFFFFF"
-   sidebarTextHighlight: "#bfa78a"
+   SidebarBackground:    "#B39169"
+   SidebarText:          "#FFFFFF"
+   SidebarTextCurrent:   "#FFFFFF"
+   SidebarTextHighlight: "#BFA78A"
+
+   stylesheet:           "stylesheet.qss"

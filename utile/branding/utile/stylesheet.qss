@@ -1,0 +1,133 @@
+/*
+*	Qt Stylesheet to bring Calamares closer to Yaru's modern aesthetic
+!	Eventually, we should make our own installer anyway for much, much fancier UI needs
+*/
+
+/* TODO: find a way to apply padding to the entire window; this does nothing */
+#viewManagerStack {
+	padding: 50px !important;
+}
+
+#mainText,
+#resultsExplanation {
+	font-size: 0px;
+	min-height: 0px;
+	height: 0px;
+	max-height: 0px;
+	color: transparent;
+	display: none;
+}
+
+#view-button-cancel {
+	qproperty-iconSize: 0px 0px;
+}
+
+QPushButton,
+QComboBox,
+QLineEdit {
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 20px;
+	padding-right: 20px;
+	border-radius: 10px;
+	color: rgb(54, 54, 54);
+	font-size: 15px;
+	text-align: center;
+}
+
+QPushButton {
+	border: none;
+	outline: none;
+	background-color: rgb(235, 235, 235);
+}
+
+QComboBox,
+QLineEdit {
+	background-color: transparent;
+	border: 2px solid rgb(221, 221, 221);
+	combobox-popup: 0;
+}
+
+QComboBox::drop-down,
+QComboBox::drop-down:hover {
+	border: none;
+	background-color: transparent;
+	subcontrol-origin: padding;
+	subcontrol-position: top right;
+	width: 50px;
+}
+
+QComboBox::down-arrow {
+	image: url(/usr/share/icons/Yaru/scalable/ui/pan-down-large-symbolic.svg);
+}
+
+QComboBox::down-arrow:on {
+	image: url(/usr/share/icons/Yaru/scalable/ui/pan-up-large-symbolic.svg);
+}
+
+QComboBox:hover,
+QPushButton:hover {
+	background-color: rgb(221, 221, 221);
+}
+
+QComboBox:disabled,
+QPushButton:disabled {
+	color: rgb(166, 166, 166);
+}
+
+QPushButton:disabled {
+	background-color: rgb(231, 231, 231);
+}
+
+QComboBox:disabled {
+	border-color: rgb(204, 204, 204);
+}
+
+QComboBoxListView,
+QAbstractItemView,
+QListView,
+QTreeView {
+	border: 1px solid rgb(221, 221, 221);
+	color: rgb(54, 54, 54);
+	outline: 0px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	font-size: 15px;
+}
+
+QComboBoxListView::item, QComboBoxListView *,
+QAbstractItemView::item, QAbstractItemView *,
+QListView::item, QListView *,
+QTreeView::item, QTreeView * {
+	font-size: 15px;
+	padding-top: 10px;
+	padding-bottom: 10px;
+	padding-left: 15px;
+	padding-right: 15px;
+}
+
+QComboBoxListView::item:hover, QComboBoxListView::item:selected,
+QAbstractItemView::item:hover, QAbstractItemView::item:selected,
+QListView:item:hover, QListView::item:selected,
+QTreeView::item:hover, QTreeView::item:selected {
+	color: rgb(54, 54, 54);
+	background-color: rgb(221, 221, 221);
+	font-size: 15px;
+}
+
+QComboBoxPrivateScroller {
+	height: 0px;
+	min-height: 0px;
+	max-height: 0px;
+	background: transparent;
+	border: none;
+}
+
+#supportButton,
+#releaseNotesButton {
+	background-color: transparent;
+	padding: 0;
+	text-decoration: underline;
+	color: rgb(0, 115.005, 228.99);
+	qproperty-iconSize: 0px 0px;
+}

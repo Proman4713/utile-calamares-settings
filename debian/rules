@@ -29,12 +29,9 @@ override_dh_auto_install:
 override_dh_missing:
 	dh_missing
 	mkdir -pv $(MODULES_DIR)
-	cp -vr common/modules/automirror $(MODULES_DIR)
 	mkdir -pv debian/calamares-settings-ubuntu-common/etc/calamares/modules
 	cp -vr common/modules/*.conf debian/calamares-settings-ubuntu-common/etc/calamares/modules
 	chmod -R 755 debian/calamares-settings-ubuntu-common/usr/lib/
-	chmod 644 $(MODULES_DIR)/automirror/automirror.conf
-	chmod 644 $(MODULES_DIR)/automirror/module.desc
 	mkdir -pv debian/calamares-settings-ubuntu-common/usr/bin/
 	mkdir -pv debian/calamares-settings-ubuntu-common/usr/libexec/
 	cp -v common/fixconkeys-part1 debian/calamares-settings-ubuntu-common/usr/libexec/fixconkeys-part1

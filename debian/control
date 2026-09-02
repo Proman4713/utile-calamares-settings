@@ -44,13 +44,9 @@ Depends: calamares (>= 3.2.14~),
          python3-distro,
          qml-module-qtquick-window2,
          qml-module-qtquick2,
-		 qt5-style-kvantum,
-		 qt6-style-kvantum,
          squashfs-tools,
          sudo,
          ${misc:Depends},
          ${shlibs:Depends}
 Description: Common Calamares Settings
- This package contains the common Calamares settings for all flavors.
- There is also a automirror Python script to set sources based on
- geolocation.
+ This package contains the common Calamares settings for Utile OS.
